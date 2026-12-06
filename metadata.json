@@ -1,0 +1,6 @@
+{
+  "name": "AUTOLUX",
+  "description": "Intelligent Room Lighting & Occupancy Monitoring System — VIT Chennai MDP Prototype for real-time PIR & LDR-based room light control, diagnostics, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
